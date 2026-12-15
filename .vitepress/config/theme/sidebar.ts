@@ -54,6 +54,7 @@ export function sidebarGuide(locale :string) {
       items: [
         { text: t('editor'), link: 'note/editor' },
         { text: t('note.ai'), link: 'note/ai' },
+        { text: t('database'), link: 'note/database' },
       ]
     },
     {

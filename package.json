@@ -1,6 +1,6 @@
 {
   "name": "pileax-docs",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Documentation for PileaX",
   "keywords": [
     "vitepress",
@@ -20,8 +20,8 @@
   "dependencies": {
     "@cynber/vitepress-valence": "^0.2.2",
     "@mermaid-js/layout-elk": "^0.2.0",
-    "@yiitap/vue": "^0.18.2",
-    "@yiitap/vue-preset": "^0.18.2",
+    "@yiitap/vue": "^0.21.1",
+    "@yiitap/vue-preset": "^0.21.1",
     "aos": "^2.3.4",
     "dayjs": "^1.11.10",
     "fast-glob": "^3.3.3",

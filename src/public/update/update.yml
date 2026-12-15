@@ -1,38 +1,46 @@
-version: 0.7.1
+version: 0.8.0
 files:
-  - url: releases/0.7.1/PileaX-0.7.1-arm64.zip
-    sha512: 0C2mNe4IeHtoUPZ6kSj/ml5DGeZz2tc1Id+T3+hLhPVB/PVBXmvtLojOI4oolL9AZC3TOk4XW6XWsXUcJeW61Q==
-    size: 181470921
-  - url: releases/0.7.1/PileaX-0.7.1-arm64.dmg
-    sha512: CGc703kjex7ZAJiR5DQx/LrVKgSQIDU7juz8SrTkPVUrBXKe4lMxubxuQhqRGzZYpa4qkBlm1uS8PD3yJx4Ckg==
-    size: 185435412
-  - url: releases/0.7.1/PileaX-0.7.1-x64.zip
-    sha512: VTbt8GO+9yyidYC5xEu+OeepcC9df/+TU6ltvw/lr7sv9YS28XarS0Xk0JSccDgWOs4eqV17bvPL/ibQR5cw8w==
-    size: 191408304
-  - url: releases/0.7.1/PileaX-0.7.1-x64.dmg
-    sha512: BQEErtUtX9edmCpHzqIqbYlpyikoT5FaDAjlnJZRrYWHmnqmVHKjQ1+hyvVapq31VEXonAqEtgO3v/YV6kDnAw==
-    size: 195450816
-  - url: releases/0.7.1/PileaX-0.7.1-x64.exe
-    sha512: TQHPCCTBZz0Asrf56jSqqpOd68eKoOsfkz5yPebveiGiHl00GJnCjbwzPQovQbLvBje6p64HgzQCLummd8JZHw==
-    size: 170342358
-  - url: releases/0.7.1/PileaX-0.7.1-x86_64.AppImage
-    sha512: JC/Agmd1A+dLVu2n8LPDYBo/jvgZbY8PWaTLGL6X49JByuQccAnYbkoDqjB/IOjJaIMpty4xV1D99xCAki1CvA==
-    size: 219610029
-    blockMapSize: 228289
-  - url: releases/0.7.1/PileaX-0.7.1-amd64.deb
-    sha512: /GYfnpgh8DBWuLNb1DvqFaS+GUHQGH3H3EVPDVEgbg3bCfz/i0HHHMd/j5Uj9zSY6DXRKzH/l4Y3q//u70VbTQ==
-    size: 178458416
-path: releases/0.7.1/PileaX-0.7.1-arm64.zip
-sha512: 0C2mNe4IeHtoUPZ6kSj/ml5DGeZz2tc1Id+T3+hLhPVB/PVBXmvtLojOI4oolL9AZC3TOk4XW6XWsXUcJeW61Q==
-releaseDate: '2026-10-13T16:13:02.636Z'
-releaseName: v0.7.1 📦
-releaseNotes: "# What's Changed\r\n\r\n\r\n## \U0001F680 Features\r\n\r\n- feat: load\
-  \ chat history when reading (#148) @pileax\r\n- feat: book multi-select operations\
-  \ (#146) @pileax\r\n\r\n## \U0001F41B Bug Fixes\r\n\r\n- fix: README ebook format\
-  \ name and badge links (#144) @kuishou68\r\n- fix: book ai chat (#152) @pileax\r\
-  \n- fix: reader chat history (#147) @pileax\r\n\r\n## \U0001F916 Maintenance\r\n\
-  \r\n- chore(deps): bump release-drafter/release-drafter from 7.7.0 to 7.10.0 (#151)\
+  - url: releases/0.8.0/PileaX-0.8.0-arm64.zip
+    sha512: K9pY0D+3T6jRLdNmmUuslKvSOtKoBeGPyUBiYwbbyqRd//spGvpQB+Zvf/NbJXDM2JzPNtCqD1YLOyQjC3Tncg==
+    size: 181858333
+  - url: releases/0.8.0/PileaX-0.8.0-arm64.dmg
+    sha512: JF+uPu5azzVrp/N+KEnfw9HT4TaTyRuLePrwVbK1goiMIuQ84sHE1Brr8mP4De6ly67vLp7QaQutXeSWPUxBfQ==
+    size: 185831175
+  - url: releases/0.8.0/PileaX-0.8.0-x64.zip
+    sha512: lBAqlzRjZsMJBUneCtKvKWTsiak0rud/vPZekstv48x8hM1owcch7jDSsi9I5Qk8gU3YvbLplwqdunE5R169+g==
+    size: 191797319
+  - url: releases/0.8.0/PileaX-0.8.0-x64.dmg
+    sha512: lWK0S/lzPQNfhIKJ5gU4OJDxJLQCNl01ywv9JRF4wPRsjN4hhkXA6vpci9wtmjk5T8ACDSQks3NhOAl7Kc8e0Q==
+    size: 195876225
+  - url: releases/0.8.0/PileaX-0.8.0-x64.exe
+    sha512: jCuc6oe2nfDxIiW7hjVyzj3msvkIal1GNhEGj7RTIfRNouD7rAj6SkhcDLqxPZPRFSZI18P5xS4WM1hcCtbNkg==
+    size: 170682532
+  - url: releases/0.8.0/PileaX-0.8.0-x86_64.AppImage
+    sha512: exwQMBHpmh2YJckVTBR+U1jsEPWjn1sHgF8DJRR4PRSOIDB5sdTyDrPX2njwYahSVWAk5RLb+gg8crJEKlQ7Rg==
+    size: 221565019
+    blockMapSize: 229487
+  - url: releases/0.8.0/PileaX-0.8.0-amd64.deb
+    sha512: s+xrpJNjMXJs53g/wT/OboJ09Rwb7Opd2oJGbi+87c3oNDjfwuDvWaDZdgbi/5K2aExetTPmb7YD1OXp8CHjng==
+    size: 180770528
+path: releases/0.8.0/PileaX-0.8.0-arm64.zip
+sha512: K9pY0D+3T6jRLdNmmUuslKvSOtKoBeGPyUBiYwbbyqRd//spGvpQB+Zvf/NbJXDM2JzPNtCqD1YLOyQjC3Tncg==
+releaseDate: '2026-12-15T00:19:43.339Z'
+releaseName: v0.8.0 📦
+releaseNotes: "# What's Changed\r\n\r\n## \U0001F680 Features\r\n\r\n- feat(note):\
+  \ database (#158) @pileax\r\n- feat(note): toggle block and collapsible heading\
+  \ (#154) @pileax\r\n\r\n## ⚡ Enhancements\r\n\r\n- enhancement: note collaboration\
+  \ (#160) @pileax\r\n\r\n## \U0001F41B Bug Fixes\r\n\r\n- chore(deps): bump hoverkraft-tech/compose-action\
+  \ from 3.2.2 to 3.2.3 (#159) @[dependabot[bot]](https://github.com/apps/dependabot)\r\
+  \n- chore(deps): bump hoverkraft-tech/compose-action from 3.2.1 to 3.2.2 (#157)\
   \ @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- chore(deps): bump\
-  \ dawidd6/action-download-artifact from 25 to 27 (#149) @[dependabot[bot]](https://github.com/apps/dependabot)\r\
-  \n\r\n**Full Changelog**: [v0.7.0...v0.7.1](https://github.com/pileax-ai/pileax/compare/v0.7.0...v0.7.1)\r\
+  \ hoverkraft-tech/compose-action from 3.2.0 to 3.2.1 (#155) @[dependabot[bot]](https://github.com/apps/dependabot)\r\
+  \n\r\n## \U0001F916 Maintenance\r\n\r\n- chore(deps): bump hoverkraft-tech/compose-action\
+  \ from 3.2.2 to 3.2.3 (#159) @[dependabot[bot]](https://github.com/apps/dependabot)\r\
+  \n- chore(deps): bump hoverkraft-tech/compose-action from 3.2.1 to 3.2.2 (#157)\
+  \ @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- chore(deps): bump\
+  \ release-drafter/release-drafter from 7.10.0 to 7.11.0 (#156) @[dependabot[bot]](https://github.com/apps/dependabot)\r\
+  \n- chore(deps): bump hoverkraft-tech/compose-action from 3.2.0 to 3.2.1 (#155)\
+  \ @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- chore(deps): bump\
+  \ dawidd6/action-download-artifact from 27 to 28 (#153) @[dependabot[bot]](https://github.com/apps/dependabot)\r\
+  \n\r\n**Full Changelog**: [v0.7.1...v0.8.0](https://github.com/pileax-ai/pileax/compare/v0.7.1...v0.8.0)\r\
   \n"
